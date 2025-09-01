@@ -1,0 +1,7 @@
+{
+  "src": [
+    "pages/PhotoSelectionPage",
+    "pages/PhotoCompletionPage",
+    "pages/Index"
+  ]
+}

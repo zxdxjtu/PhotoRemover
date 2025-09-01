@@ -1,0 +1,94 @@
+# HarmonyOS DevEco Studio
+# Build and cache files
+entry/build/
+.hvigor/
+build/
+**/build/
+**/intermediates/
+**/.caches/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local configuration files (DO NOT COMMIT - 包含敏感信息)
+local.properties
+build-profile.json5
+**/signingConfigs/
+*.p12
+*.jks
+*.keystore
+*.cer
+*.p7b
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Node modules
+node_modules/
+oh_modules/.bin/
+oh_modules/.cache/
+oh_modules/.staging/
+
+# Package files
+*.tgz
+*.tar.gz
+*.zip
+
+# Coverage directory
+coverage/
+*.lcov
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# 测试和输出文件
+test_output/
+*.hap
+entry/build/default/outputs/
+
+# 密钥和证书文件（重要：绝不提交）
+*.key
+*.pem
+**/certificates/
+**/keystore/
+/Users/*/
+
+# Lock files
+oh-package-lock.json5
+package-lock.json
+
+# Logs
+logs
+*.log

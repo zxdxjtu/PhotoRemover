@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "快速照片删除"
+    },
+    {
+      "name": "permission_read_media_reason",
+      "value": "需要访问您的照片以进行快速筛选删除"
+    },
+    {
+      "name": "permission_read_imagevideo_reason", 
+      "value": "需要访问您的照片和视频以进行快速筛选删除"
+    },
+    {
+      "name": "permission_reason_read_media",
+      "value": "需要访问您的照片以进行快速筛选删除"
+    },
+    {
+      "name": "permission_reason_write_media",
+      "value": "需要删除您选中的照片"
+    }
+  ]
+}
